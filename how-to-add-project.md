@@ -3,10 +3,10 @@
 #### 全局配置
 
 + config.yaml 配置project_name项，指定项目的目录名称  
-+ config.personal.yaml 或 config.xxx.yaml(xxx为项目名) 需要配置几个与框架相关的路径
++ config.personal.yaml 或 config.xxx.yaml(xxx为project_name) 需要配置几个与框架相关的路径
 	```
 	input_root: 原始资源根目录
-	mtool_root: mtool源代码所在目录
+	rtool_root: rtool源代码所在目录
 	output_root: 处理完成后资源存放的根目录
 	cache_dir: 中间工作目录及缓存目录的根目录
 	```
